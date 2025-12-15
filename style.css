@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/*classe flex*/
+
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.space-around {
+    justify-content: space-around;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.gap-16{
+    gap: 16px;
+}
+
+.gap-50{
+    gap: 50px;
+}
+/*classe de dimensions*/
+
+.w-100{
+    width: 100%;
+}
+
+.w-50 {
+    width: 50%;
+}
+
+.w-48 {
+    width: 48%;
+
+}
+
+.w-33 {
+    width: 33%;
+}
+
+.w-25 {
+    width: 25%;
+}
+
+.w-10{
+    width: 10%;
+}
+
+/* MARGINS*/
+.margin-top-50{
+    margin-top: 50px;
+} 
+/*autre*/
+
+.container-1000{
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+.btn{
+color: rgb(255, 85, 0);
+border-radius: 100px;
+display: inline-block;
+height: 30px;
+}
+
+/* header*/
+
+header ul {
+    list-style: none;
+}
+
+header {
+    padding: 10px 64px;
+}
+
+/*p*/
+
+p{
+    font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.carte-recette {
+    background-color: antiquewhite;
+    margin-bottom: 30px;
+}
